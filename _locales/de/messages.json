@@ -1,0 +1,9 @@
+{
+  "extName": { "message": "SauceNAO Search", "description": "Name der Erweiterung" },
+  "extDescription": { "message": "Rechtsklick auf ein Bild, um die Quelle bei SauceNAO zu finden.", "description": "Beschreibung der Erweiterung" },
+  "menuTitle": { "message": "Bild auf SauceNAO suchen", "description": "Kontextmenüeintrag beim Rechtsklick auf ein Bild" },
+  "popupTitle": { "message": "Einstellungen", "description": "Überschrift des Popups" },
+  "languageLabel": { "message": "Sprache", "description": "Beschriftung der Sprachauswahl" },
+  "langAuto": { "message": "Automatisch (Browsersprache)", "description": "Option, die der Browsersprache folgt" },
+  "savedMsg": { "message": "Gespeichert", "description": "Bestätigung nach dem Ändern der Sprache" }
+}

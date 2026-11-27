@@ -1,0 +1,9 @@
+{
+  "extName": { "message": "SauceNAO Search", "description": "Extension name" },
+  "extDescription": { "message": "Right-click an image to find its source on SauceNAO.", "description": "Extension description" },
+  "menuTitle": { "message": "Search image on SauceNAO", "description": "Context menu entry shown when right-clicking an image" },
+  "popupTitle": { "message": "Settings", "description": "Popup heading" },
+  "languageLabel": { "message": "Language", "description": "Label of the language selector" },
+  "langAuto": { "message": "Automatic (browser language)", "description": "Option that follows the browser language" },
+  "savedMsg": { "message": "Saved", "description": "Confirmation shown after changing the language" }
+}

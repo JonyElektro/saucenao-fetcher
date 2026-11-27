@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>SauceNAO Search</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff; --fg: #202124; --muted: #5f6368;
+      --border: #dadce0; --accent: #1a73e8; --field: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #202124; --fg: #e8eaed; --muted: #9aa0a6;
+        --border: #5f6368; --accent: #8ab4f8; --field: #2b2c2f;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; width: 280px; padding: 16px;
+      background: var(--bg); color: var(--fg);
+      font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    h1 { margin: 0 0 14px; font-size: 15px; font-weight: 600; }
+    label { display: block; margin-bottom: 6px; color: var(--muted); font-size: 12px; }
+    select {
+      width: 100%; padding: 8px 10px; font: inherit;
+      color: var(--fg); background: var(--field);
+      border: 1px solid var(--border); border-radius: 6px;
+    }
+    select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+    #status {
+      height: 18px; margin-top: 10px; font-size: 12px;
+      color: var(--accent); opacity: 0; transition: opacity .2s;
+    }
+    #status.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <h1 id="title"></h1>
+  <label for="language" id="label"></label>
+  <select id="language"></select>
+  <div id="status" role="status" aria-live="polite"></div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
