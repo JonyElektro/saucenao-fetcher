@@ -1,0 +1,26 @@
+Privacy Policy — SauceNAO Search
+Last updated: November 27, 2026
+
+SauceNAO Search ("the extension") adds an option to the right-click menu of images in Google Chrome that opens a SauceNAO reverse image search for the selected image.
+
+1. Data we collect
+We do not collect, store, sell or share any personal information. The extension has no servers, no analytics, no advertising and no tracking, and it does not execute remote code.
+
+2. How the extension works
+When you right-click an image and choose "Search image on SauceNAO", the extension reads the address (URL) of that image and opens a new browser tab at saucenao.com with that URL included. This only happens when you choose the option. The extension does not read page content or your browsing history, and it does not run in the background on the pages you visit.
+
+3. Third-party service
+Once the new tab opens, saucenao.com receives the image URL and processes it under its own terms and privacy policy. The extension is not affiliated with, endorsed by or sponsored by SauceNAO, and we do not control how that website handles data.
+
+4. Local storage
+The extension saves your language preference using Chrome's storage API (chrome.storage.sync). We cannot access it. If you are signed in to Chrome with sync enabled, Chrome may sync this setting across your devices through your Google account, under Google's privacy policy.
+
+5. Permissions
+- contextMenus: to show the "Search image on SauceNAO" option when right-clicking an image.
+- storage: to remember your language preference.
+
+6. Changes
+If this policy changes, the date above will be updated.
+
+7. Contact
+For questions, contact: jony.wazap@gmail.com
